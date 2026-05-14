@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>Contact - SKILLMAP</title>
+
+  <!-- GOOGLE FONT -->
+
+  <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+  <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    }
+
+    body{
+      background:#0f172a;
+      color:white;
+      overflow-x:hidden;
+    }
+
+    a{
+      text-decoration:none;
+    }
+
+    /* ================= NAVBAR ================= */
+
+    nav{
+      width:100%;
+      padding:22px 8%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+
+      background:rgba(15,23,42,0.92);
+
+      position:sticky;
+      top:0;
+      z-index:1000;
+
+      border-bottom:
+      1px solid rgba(255,255,255,0.08);
+
+      backdrop-filter:blur(10px);
+    }
+
+    .logo{
+      font-size:30px;
+      font-weight:700;
+      color:#60a5fa;
+    }
+
+    nav ul{
+      display:flex;
+      list-style:none;
+      gap:30px;
+    }
+
+    nav ul li a{
+      color:white;
+      transition:0.3s;
+      position:relative;
+    }
+
+    nav ul li a::after{
+      content:"";
+      position:absolute;
+      left:0;
+      bottom:-5px;
+      width:0%;
+      height:2px;
+      background:#60a5fa;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover::after{
+      width:100%;
+    }
+
+    nav ul li a:hover{
+      color:#60a5fa;
+    }
+
+    /* ================= HERO ================= */
+
+    .hero{
+      padding:120px 8% 70px;
+      text-align:center;
+
+      background:
+      radial-gradient(circle at top left,
+      rgba(59,130,246,0.25),
+      transparent 30%),
+
+      radial-gradient(circle at bottom right,
+      rgba(37,99,235,0.20),
+      transparent 30%),
+
+      #0f172a;
+    }
+
+    .hero h1{
+      font-size:62px;
+      margin-bottom:20px;
+    }
+
+    .hero p{
+      max-width:750px;
+      margin:auto;
+      color:#cbd5e1;
+      line-height:1.9;
+      font-size:18px;
+    }
+
+    /* ================= CONTACT INFO ================= */
+
+    .contact-section{
+      padding:40px 8% 100px;
+    }
+
+    .contact-container{
+      display:grid;
+
+      grid-template-columns:
+      repeat(auto-fit,minmax(320px,1fr));
+
+      gap:35px;
+    }
+
+    .contact-card{
+      background:linear-gradient(
+      145deg,
+      rgba(255,255,255,0.06),
+      rgba(255,255,255,0.03)
+      );
+
+      border:1px solid rgba(255,255,255,0.08);
+
+      border-radius:24px;
+
+      padding:35px;
+
+      transition:0.4s;
+
+      position:relative;
+
+      overflow:hidden;
+    }
+
+    .contact-card::before{
+      content:"";
+      position:absolute;
+
+      width:160px;
+      height:160px;
+
+      background:rgba(59,130,246,0.12);
+
+      border-radius:50%;
+
+      top:-70px;
+      right:-70px;
+    }
+
+    .contact-card:hover{
+      transform:translateY(-10px);
+      border-color:#3b82f6;
+    }
+
+    .contact-icon{
+      width:70px;
+      height:70px;
+
+      border-radius:18px;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+
+      font-size:30px;
+
+      margin-bottom:25px;
+
+      background:linear-gradient(
+      135deg,
+      #3b82f6,
+      #2563eb
+      );
+    }
+
+    .contact-card h2{
+      margin-bottom:15px;
+      font-size:28px;
+    }
+
+    .contact-card p{
+      color:#cbd5e1;
+      line-height:1.9;
+      margin-bottom:12px;
+    }
+
+    .highlight{
+      color:#60a5fa;
+      font-weight:600;
+    }
+
+    /* ================= EXTRA INFO ================= */
+
+    .extra-info{
+      margin-top:70px;
+
+      background:#111c33;
+
+      border-radius:24px;
+
+      padding:45px;
+
+      border:1px solid rgba(255,255,255,0.08);
+
+      text-align:center;
+    }
+
+    .extra-info h2{
+      font-size:42px;
+      margin-bottom:20px;
+    }
+
+    .extra-info p{
+      color:#cbd5e1;
+      line-height:1.9;
+      max-width:850px;
+      margin:auto;
+      font-size:17px;
+    }
+
+    .info-stats{
+      margin-top:40px;
+
+      display:grid;
+
+      grid-template-columns:
+      repeat(auto-fit,minmax(220px,1fr));
+
+      gap:25px;
+    }
+
+    .info-box{
+      background:rgba(255,255,255,0.05);
+
+      padding:30px;
+
+      border-radius:18px;
+
+      transition:0.3s;
+    }
+
+    .info-box:hover{
+      transform:translateY(-6px);
+    }
+
+    .info-box h3{
+      font-size:38px;
+      color:#60a5fa;
+      margin-bottom:10px;
+    }
+
+    .info-box span{
+      color:#cbd5e1;
+    }
+
+    /* ================= FOOTER ================= */
+
+    footer{
+      padding:30px 8%;
+      text-align:center;
+      color:#94a3b8;
+
+      border-top:
+      1px solid rgba(255,255,255,0.08);
+    }
+
+    /* ================= RESPONSIVE ================= */
+
+    @media(max-width:700px){
+
+      nav ul{
+        display:none;
+      }
+
+      .hero h1{
+        font-size:44px;
+      }
+
+      .extra-info h2{
+        font-size:34px;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+
+  <nav>
+
+    <div class="logo">
+      SKILLMAP
+    </div>
+
+    <ul>
+
+      <li>
+        <a href="mini proj.html">Home</a>
+      </li>
+
+      <li>
+        <a href="courses.html">Courses</a>
+      </li>
+
+    </ul>
+
+  </nav>
+
+
+
+
+
+  <!-- ================= HERO ================= -->
+
+  <section class="hero">
+
+    <h1>
+      Contact & Information
+    </h1>
+
+    <p>
+
+      Get connected with SKILLMAP and explore
+      more information about our learning platform,
+      support services, and digital skill programs.
+
+    </p>
+
+  </section>
+
+
+
+
+
+  <!-- ================= CONTACT SECTION ================= -->
+
+  <section class="contact-section">
+
+    <div class="contact-container">
+
+
+
+
+      <!-- CONTACT -->
+
+      <div class="contact-card">
+
+        <div class="contact-icon">
+          📞
+        </div>
+
+        <h2>
+          Contact Details
+        </h2>
+
+        <p>
+          <span class="highlight">Phone:</span>
+          +91 98765 43210
+        </p>
+
+        <p>
+          <span class="highlight">Email:</span>
+          support@skillmap.com
+        </p>
+
+        <p>
+          <span class="highlight">Website:</span>
+          www.skillmap.com
+        </p>
+
+      </div>
+
+
+
+
+      <!-- ADDRESS -->
+
+      <div class="contact-card">
+
+        <div class="contact-icon">
+          📍
+        </div>
+
+        <h2>
+          Address
+        </h2>
+
+        <p>
+
+          SKILLMAP Learning Center,
+          Chennai, Tamil Nadu,
+          India.
+
+        </p>
+
+        <p>
+
+          Open Monday to Saturday
+          from 9:00 AM to 7:00 PM.
+
+        </p>
+
+      </div>
+
+
+
+
+      <!-- SOCIAL -->
+
+      <div class="contact-card">
+
+        <div class="contact-icon">
+          🌐
+        </div>
+
+        <h2>
+          Follow Us
+        </h2>
+
+        <p>
+          Instagram : @skillmap
+        </p>
+
+        <p>
+          LinkedIn : SKILLMAP Official
+        </p>
+
+        <p>
+          YouTube : SKILLMAP Learning
+        </p>
+
+      </div>
+
+    </div>
+
+
+
+
+
+    <!-- ================= EXTRA INFO ================= -->
+
+    <div class="extra-info">
+
+      <h2>
+        Why Students Love SKILLMAP
+      </h2>
+
+      <p>
+
+        SKILLMAP provides practical learning,
+        modern digital skill training,
+        career-focused guidance,
+        and interactive project-based education
+        designed for students and future professionals.
+
+      </p>
+
+      <div class="info-stats">
+
+        <div class="info-box">
+
+          <h3>10K+</h3>
+
+          <span>
+            Active Students
+          </span>
+
+        </div>
+
+        <div class="info-box">
+
+          <h3>120+</h3>
+
+          <span>
+            Online Courses
+          </span>
+
+        </div>
+
+        <div class="info-box">
+
+          <h3>95%</h3>
+
+          <span>
+            Satisfaction Rate
+          </span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+
+
+  <!-- ================= FOOTER ================= -->
+
+  <footer>
+
+    © 2026 SKILLMAP • Designed For Future Learners
+
+  </footer>
+
+
+
+
+
+  <!-- ================= JAVASCRIPT ================= -->
+
+  <script>
+
+    const cards =
+    document.querySelectorAll(".contact-card, .info-box");
+
+    cards.forEach(card => {
+
+      card.addEventListener("mouseenter", () => {
+
+        card.style.transform =
+        "translateY(-10px) scale(1.02)";
+
+      });
+
+      card.addEventListener("mouseleave", () => {
+
+        card.style.transform =
+        "translateY(0px) scale(1)";
+
+      });
+
+    });
+
+  </script>
+
+</body>
+</html>

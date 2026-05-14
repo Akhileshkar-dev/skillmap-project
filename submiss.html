@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Enrollment Successful</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+    }
+
+    body{
+
+      min-height:100vh;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+
+      background:
+      linear-gradient(
+      rgba(15,23,42,0.92),
+      rgba(15,23,42,0.92)
+      ),
+
+      url('https://miro.medium.com/1*IYQnAWgsoxvm8XPP2Rmzbg.jpeg');
+
+      background-size:cover;
+      background-position:center;
+
+      color:white;
+
+      padding:20px;
+    }
+
+    .success-box{
+
+      width:100%;
+      max-width:650px;
+
+      text-align:center;
+
+      background:
+      rgba(17,24,39,0.88);
+
+      backdrop-filter:blur(10px);
+
+      padding:60px 40px;
+
+      border-radius:30px;
+
+      border:
+      1px solid rgba(255,255,255,0.08);
+
+      box-shadow:
+      0 10px 40px rgba(0,0,0,0.5);
+
+      animation:fadeIn 1s ease;
+    }
+
+    .check{
+
+      width:120px;
+      height:120px;
+
+      margin:auto auto 30px;
+
+      border-radius:50%;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+
+      font-size:60px;
+
+      background:
+      linear-gradient(
+      135deg,
+      #22c55e,
+      #16a34a
+      );
+
+      box-shadow:
+      0 10px 30px rgba(34,197,94,0.4);
+    }
+
+    h1{
+      font-size:48px;
+      margin-bottom:18px;
+    }
+
+    p{
+      color:#cbd5e1;
+      line-height:1.9;
+      font-size:18px;
+      margin-bottom:35px;
+    }
+
+    .info{
+
+      background:
+      rgba(255,255,255,0.05);
+
+      border:
+      1px solid rgba(255,255,255,0.06);
+
+      border-radius:20px;
+
+      padding:25px;
+
+      margin-bottom:35px;
+    }
+
+    .info h3{
+      margin-bottom:15px;
+      color:#60a5fa;
+    }
+
+    .info p{
+      margin:0;
+      font-size:16px;
+    }
+
+    .btn{
+
+      display:inline-block;
+
+      padding:16px 34px;
+
+      border-radius:14px;
+
+      background:
+      linear-gradient(
+      135deg,
+      #2563eb,
+      #3b82f6
+      );
+
+      color:white;
+
+      font-weight:600;
+
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      transform:translateY(-4px);
+
+      box-shadow:
+      0 10px 25px rgba(37,99,235,0.4);
+    }
+
+    @keyframes fadeIn{
+
+      from{
+        opacity:0;
+        transform:translateY(30px);
+      }
+
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+
+    }
+
+    @media(max-width:768px){
+
+      .success-box{
+        padding:45px 25px;
+      }
+
+      h1{
+        font-size:36px;
+      }
+
+      p{
+        font-size:16px;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <div class="success-box">
+
+    <!-- SUCCESS ICON -->
+
+    <div class="check">
+      ✓
+    </div>
+
+
+
+
+    <!-- MESSAGE -->
+
+    <h1>
+      Enrollment Successful!
+    </h1>
+
+    <p>
+
+      Congratulations! Your enrollment for the
+      Web Development Course has been submitted successfully.
+      Our team will contact you shortly with further details.
+
+    </p>
+
+
+
+
+    <!-- COURSE DETAILS -->
+
+    <div class="info">
+
+      <h3>
+        Enrollment Summary
+      </h3>
+
+      <p>
+
+        Course that you have enrolled is done! <br>
+        Duration: 6 Months <br>
+        Fees: ₹24,999 <br>
+        Mode: Online + Live Classes
+
+      </p>
+
+    </div>
+
+
+
+
+    <!-- BUTTON -->
+
+    <a href="courses.html"
+       class="btn">
+
+      Back to Courses
+
+    </a>
+
+  </div>
+
+</body>
+</html>

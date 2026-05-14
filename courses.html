@@ -1,0 +1,728 @@
+<!-- ========================================= -->
+<!-- CREATE A NEW FILE NAMED: courses.html -->
+<!-- ========================================= -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>SKILLMAP Courses</title>
+
+  <!-- GOOGLE FONT -->
+
+  <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+  <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+
+
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    }
+
+    body{
+      background:#0f172a;
+      color:white;
+    }
+
+    a{
+      text-decoration:none;
+    }
+
+    /* ================= NAVBAR ================= */
+
+    nav{
+      width:100%;
+      padding:22px 8%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+
+      background:#111827;
+
+      position:sticky;
+      top:0;
+      z-index:1000;
+
+      border-bottom:
+      1px solid rgba(255,255,255,0.08);
+    }
+
+    .logo{
+      font-size:30px;
+      font-weight:700;
+      color:#60a5fa;
+    }
+
+    nav ul{
+      display:flex;
+      list-style:none;
+      gap:30px;
+    }
+
+    nav ul li a{
+      color:white;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover{
+      color:#60a5fa;
+    }
+
+    /* ================= HERO ================= */
+
+    .hero{
+      padding:120px 8% 80px;
+      text-align:center;
+
+      background:
+      radial-gradient(circle at top,
+      rgba(59,130,246,0.25),
+      transparent 35%),
+
+      #0f172a;
+    }
+
+    .hero h1{
+      font-size:60px;
+      margin-bottom:20px;
+    }
+
+    .hero p{
+      max-width:700px;
+      margin:auto;
+      color:#cbd5e1;
+      line-height:1.8;
+      font-size:18px;
+    }
+
+    /* ================= COURSES ================= */
+
+    .courses{
+      padding:60px 8% 100px;
+    }
+
+    .course-grid{
+      display:grid;
+
+      grid-template-columns:
+      repeat(auto-fit,minmax(300px,1fr));
+
+      gap:30px;
+    }
+
+    .course-card{
+
+      background:linear-gradient(
+      145deg,
+      rgba(255,255,255,0.06),
+      rgba(255,255,255,0.03)
+      );
+
+      border:1px solid rgba(255,255,255,0.08);
+
+      border-radius:24px;
+
+      padding:30px;
+
+      transition:0.4s;
+
+      position:relative;
+
+      overflow:hidden;
+    }
+
+    .course-card:hover{
+      transform:translateY(-10px);
+      border-color:#3b82f6;
+    }
+
+    .course-icon{
+      width:70px;
+      height:70px;
+
+      border-radius:18px;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+
+      font-size:30px;
+
+      margin-bottom:25px;
+
+      background:linear-gradient(
+      135deg,
+      #3b82f6,
+      #2563eb
+      );
+    }
+
+    .course-card h2{
+      margin-bottom:15px;
+      font-size:28px;
+    }
+
+    .course-card p{
+      color:#cbd5e1;
+      line-height:1.8;
+      margin-bottom:25px;
+    }
+
+    .course-btn{
+      display:inline-block;
+
+      padding:12px 24px;
+
+      border-radius:12px;
+
+      background:#2563eb;
+
+      color:white;
+
+      transition:0.3s;
+    }
+
+    .course-btn:hover{
+      background:#3b82f6;
+    }
+
+    /* ================= FOOTER ================= */
+
+    footer{
+      text-align:center;
+      padding:30px;
+      color:#94a3b8;
+
+      border-top:
+      1px solid rgba(255,255,255,0.08);
+    }
+
+    /* ================= RESPONSIVE ================= */
+
+    @media(max-width:700px){
+
+      .hero h1{
+        font-size:42px;
+      }
+
+      nav ul{
+        display:none;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+
+
+
+  <!-- ================= NAVBAR ================= -->
+
+  <nav>
+
+    <div class="logo">
+      SKILLMAP
+    </div>
+
+    <ul>
+
+      <li>
+        <a href="mini proj.html">Home</a>
+      </li>
+
+      <li>
+        <a href="aboute.html">About</a>
+      </li>
+
+      <li>
+        <a href="contact.html">Contact</a>
+      </li>
+
+    </ul>
+
+  </nav>
+
+
+
+
+  <!-- ================= HERO ================= -->
+
+  <section class="hero">
+
+    <h1>
+      Explore Our Courses
+    </h1>
+
+    <p>
+
+      Learn modern digital skills with interactive
+      lessons, practical projects, and career-focused
+      learning paths.
+
+    </p>
+
+  </section>
+
+
+
+
+  <!-- ================= COURSES ================= -->
+
+  <section class="courses">
+
+    <div class="course-grid">
+
+
+
+
+      <!-- WEB DEVELOPMENT -->
+
+      <div class="course-card">
+
+        <div class="course-icon">
+          💻
+        </div>
+
+        <h2>
+          Web Development
+        </h2>
+
+        <p>
+
+          Learn HTML, CSS, JavaScript,
+          responsive design, APIs,
+          and frontend frameworks.
+
+        </p>
+
+        <a href="webdev.html"
+           class="course-btn">
+
+          Start Course
+
+        </a>
+
+      </div>
+
+
+
+
+      <!-- UI UX -->
+
+      <div class="course-card">
+
+        <div class="course-icon">
+          🎨
+        </div>
+
+        <h2>
+          UI / UX Design
+        </h2>
+
+        <p>
+
+          Master wireframing,
+          typography, color theory,
+          and modern user experience design.
+
+        </p>
+
+        <a href="uiux.html"
+           class="course-btn">
+
+          Start Course
+
+        </a>
+
+      </div>
+
+
+
+
+      <!-- DATA ANALYTICS -->
+
+      <div class="course-card">
+
+        <div class="course-icon">
+          📊
+        </div>
+
+        <h2>
+          Data Analytics
+        </h2>
+
+        <p>
+
+          Understand spreadsheets,
+          visualization, dashboards,
+          and data-driven thinking.
+
+        </p>
+
+        <a href="dataAnal.html"
+           class="course-btn">
+
+          Start Course
+
+        </a>
+
+      </div>
+
+
+
+
+      <!-- CYBER SECURITY -->
+
+      <div class="course-card">
+
+        <div class="course-icon">
+          🔐
+        </div>
+
+        <h2>
+          Cyber Security
+        </h2>
+
+        <p>
+
+          Learn ethical hacking,
+          network protection,
+          and cybersecurity basics.
+
+        </p>
+
+        <a href="cybersecurity.html"
+           class="course-btn">
+
+          Start Course
+
+        </a>
+
+      </div>
+
+
+
+
+      <!-- AI -->
+
+      <div class="course-card">
+
+        <div class="course-icon">
+          🤖
+        </div>
+
+        <h2>
+          Artificial Intelligence
+        </h2>
+
+        <p>
+
+          Explore machine learning,
+          neural networks,
+          and AI-powered applications.
+
+        </p>
+
+        <a href="ai.html"
+           class="course-btn">
+
+          Start Course
+
+        </a>
+
+      </div>
+
+
+
+
+      <!-- APP DEVELOPMENT -->
+
+      <div class="course-card">
+
+        <div class="course-icon">
+          📱
+        </div>
+
+        <h2>
+          App Development
+        </h2>
+
+        <p>
+
+          Build Android and iOS apps
+          using modern technologies
+          and frameworks.
+
+        </p>
+
+        <a href="appdev.html"
+           class="course-btn">
+
+          Start Course
+
+        </a>
+
+      </div>
+
+
+     <!-- DIGITAL MARKETING -->
+
+<div class="course-card">
+
+  <div class="course-icon">
+    📢
+  </div>
+
+  <h2>
+    Digital Marketing
+  </h2>
+
+  <p>
+
+    Learn SEO, social media marketing,
+    content creation, branding,
+    and online advertising strategies.
+
+  </p>
+
+  <a href="digitalmarketing.html"
+     class="course-btn">
+
+    Start Course
+
+  </a>
+
+</div>
+
+
+
+
+<!-- CLOUD COMPUTING -->
+
+<div class="course-card">
+
+  <div class="course-icon">
+    ☁️
+  </div>
+
+  <h2>
+    Cloud Computing
+  </h2>
+
+  <p>
+
+    Understand cloud platforms,
+    deployment, storage,
+    and modern cloud architecture.
+
+  </p>
+
+  <a href="cloudcomputing.html"
+     class="course-btn">
+
+    Start Course
+
+  </a>
+
+</div>
+
+
+
+
+<!-- GAME DEVELOPMENT -->
+
+<div class="course-card">
+
+  <div class="course-icon">
+    🎮
+  </div>
+
+  <h2>
+    Game Development
+  </h2>
+
+  <p>
+
+    Create 2D and 3D games using
+    modern engines, animation,
+    and game physics.
+
+  </p>
+
+  <a href="gamedev.html"
+     class="course-btn">
+
+    Start Course
+
+  </a>
+
+</div>
+
+
+
+
+<!-- BLOCKCHAIN -->
+
+<div class="course-card">
+
+  <div class="course-icon">
+    ⛓️
+  </div>
+
+  <h2>
+    Blockchain
+  </h2>
+
+  <p>
+
+    Learn cryptocurrency basics,
+    smart contracts,
+    and decentralized applications.
+
+  </p>
+
+  <a href="blockchain.html"
+     class="course-btn">
+
+    Start Course
+
+  </a>
+
+</div>
+
+
+
+
+<!-- GRAPHIC DESIGN -->
+
+<div class="course-card">
+
+  <div class="course-icon">
+    🖌️
+  </div>
+
+  <h2>
+    Graphic Design
+  </h2>
+
+  <p>
+
+    Master Photoshop, branding,
+    poster creation,
+    and visual communication skills.
+
+  </p>
+
+  <a href="graphicdesign.html"
+     class="course-btn">
+
+    Start Course
+
+  </a>
+
+</div>
+
+
+
+
+<!-- DEVOPS -->
+
+<div class="course-card">
+
+  <div class="course-icon">
+    ⚙️
+  </div>
+
+  <h2>
+    DevOps Engineering
+  </h2>
+
+  <p>
+
+    Learn CI/CD pipelines,
+    Docker, Kubernetes,
+    and automation workflows.
+
+  </p>
+
+  <a href="devops.html"
+     class="course-btn">
+
+    Start Course
+
+  </a>
+
+</div>
+
+    </div>
+
+  </section>
+
+
+
+
+  <!-- ================= FOOTER ================= -->
+
+  <footer>
+
+    © 2026 SKILLMAP • Learn Modern Skills
+
+  </footer>
+
+
+
+
+  <!-- ================= JAVASCRIPT ================= -->
+
+  <script>
+
+    /* ================= CARD ANIMATION ================= */
+
+    const cards =
+    document.querySelectorAll(".course-card");
+
+    cards.forEach(card => {
+
+      card.addEventListener("mouseenter", () => {
+
+        card.style.transform =
+        "translateY(-12px) scale(1.02)";
+
+      });
+
+      card.addEventListener("mouseleave", () => {
+
+        card.style.transform =
+        "translateY(0px) scale(1)";
+
+      });
+
+    });
+
+  </script>
+
+</body>
+</html>
